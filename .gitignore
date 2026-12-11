@@ -53,3 +53,13 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Mac files
+*.DS_Store
+exec_mac
+
+# Datasets
+code/datasets/*
+!code/datasets/README.md
+
+# 
